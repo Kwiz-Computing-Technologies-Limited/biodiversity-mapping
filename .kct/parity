@@ -1,0 +1,3 @@
+# .kct/parity: every CI job the host runs, and how it runs on our side (kct-lifecycle, D-090).
+claude-review           n/a     AI review (anthropics/claude-code-action@v1), not a build or test of the code
+claude-security-review  n/a     AI review (anthropics/claude-code-security-review@main), not a build or test of the code
